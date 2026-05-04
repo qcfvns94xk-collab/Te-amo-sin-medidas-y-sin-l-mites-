@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para mi niña ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f0f1a, #1a1a2e);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* INTRO */
+#intro {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: #0b0b16;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: introFade 3s forwards;
+}
+@keyframes introFade {
+  0% {opacity: 1;}
+  80% {opacity: 1;}
+  100% {opacity: 0; visibility: hidden;}
+}
+
+/* LOGIN */
+#login {
+  min-height: 100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+input {
+  padding:10px;
+  border-radius:10px;
+  border:none;
+  margin-top:10px;
+}
+
+button {
+  margin-top:10px;
+  padding:10px 20px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+/* CARTA */
+#carta {
+  display:none;
+  padding:30px;
+  max-width:800px;
+  margin:auto;
+  line-height:1.8;
+}
+
+/* NOMBRE */
+#name {
+  position:fixed;
+  width:100%;
+  text-align:center;
+  top:40%;
+  font-size:70px;
+  opacity:0.05;
+  pointer-events:none;
+  animation: floatName 6s infinite;
+}
+@keyframes floatName {
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-20px);}
+  100%{transform:translateY(0);}
+}
+
+/* CORAZONES CLICK */
+.heart {
+  position: fixed;
+  font-size: 20px;
+  pointer-events: none;
+  animation: pop 1s ease-out forwards;
+}
+@keyframes pop {
+  0% {transform: scale(0.3); opacity: 1;}
+  100% {transform: translateY(-80px) scale(1.5); opacity: 0;}
+}
+
+/* FINAL */
+#final {
+  display:none;
+  text-align:center;
+  padding:50px;
+}
+
+#final button:first-child {
+  background:#ff4d6d;
+  color:white;
+}
+
+#noBtn {
+  background:gray;
+  color:white;
+  position:relative;
+}
+
+/* ENDING */
+#ending {
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100vh;
+  background:black;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  opacity:0;
+  visibility:hidden;
+  transition:1.5s;
+  z-index:1000;
+}
+#ending h1 {
+  color:#ff4d6d;
+  font-size:40px;
+}
+</style>
+</head>
+
+<body onclick="clickHeart(event)">
+
+<div id="intro"><h2>💌 Cargando nuestra historia…</h2></div>
+
+<div id="name">ALEJANDRA</div>
+
+<!-- 🎵 MÚSICA -->
+<audio id="music" loop preload="auto">
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8b7b6f6d6.mp3?filename=romantic-piano-ambient-110397.mp3" type="audio/mpeg">
+</audio>
+
+<div id="login">
+<h2>🔐 Carta privada</h2>
+<input type="password" id="password">
+<button onclick="checkPassword()">Entrar ❤️</button>
+</div>
+
+<!-- 💌 CARTA COMPLETA (NO RECORTADA) -->
+<div id="carta">
+
+<h1>Mi niña, mi vida… ❤️</h1>
+
+<p>No soy bueno expresando todo lo que siento, pero esto es lo más sincero que puedo darte. Léelo despacio… sin prisa.</p>
+
+<p>Leí tu carta y cuando dijiste que soy tu hilo rojo, algo dentro de mí se movió muy fuerte… porque no lo sentí como una frase bonita, lo sentí como algo real entre nosotros.</p>
+
+<p>Y si tú me ves así… yo necesito que sepas lo que eres tú para mí, sin adornos, sin máscaras.</p>
+
+<p>Tú eres esa persona que cambió la forma en la que entiendo el amor. No porque seas perfecta, sino porque eres real.</p>
+
+<p>Y me duele cuando dices que eres fea… porque cuando te veo, yo no veo eso. Veo tus ojitos… en los que me pierdo sin darme cuenta. Veo tu sonrisa, que me desarma por completo. Y veo algo que no encuentro en nadie más.</p>
+
+<p><b>I swear… when I see you smile, everything else disappears.</b></p>
+
+<p>Y cuando sacas ese lado tuyo tan tierno… esa niña interior que llevas dentro… me nace algo que no controlo. Ganas de cuidarte, de protegerte, de decirte que no estás sola.</p>
+
+<p>Porque si el mundo algún día te pesa… yo quiero ser ese lugar donde puedas descansar.</p>
+
+<p>No me importa si el mundo está en contra de lo nuestro… si algún día eso pasa, yo me pongo en contra del mundo contigo.</p>
+
+<p>Porque dejarte no es una opción para mí. Ya no lo es.</p>
+
+<p>Quiero ser tu Sant Jordi… no solo en lo bonito, sino también en lo difícil. El que se queda, el que no se va, el que te elige incluso cuando todo es complicado.</p>
+
+<p>Cada cop que veig un lliri, penso en tu… (Cada vez que veo un lirio, pienso en ti…) y no sé explicarlo, pero siento que todo me regresa a ti.</p>
+
+<p>Y contigo entendí algo que no había sentido antes… que el amor real no siempre se explica, se siente. <i>It’s not about perfection, it’s about connection.</i></p>
+
+<p>A veces no tengo todo el tiempo que quisiera para ti… pero siempre intento darte lo mejor de mí, aunque sea poco.</p>
+
+<p>Porque tú mereces eso y más.</p>
+
+<p>Y hay algo que me cuesta decir… porque un “te amo” no alcanza. Lo que siento por ti es más grande que una frase. Es algo que vive en mí todo el tiempo, incluso cuando no lo digo.</p>
+
+<p><b>Mi niña… si tú eres mi hilo rojo, entonces yo quiero ser ese lugar al que siempre puedas volver sin miedo.</b></p>
+
+<p>Y tú… tú eres mi hogar, mi paz, mi everything.</p>
+
+<p>Te amo de una forma que ni yo mismo entiendo… pero la siento real, en el pecho, todos los días.</p>
+
+<h2>
+Te amo infinito ❤️<br>
+I love you infinitely<br>
+T’estimo infinit 💗
+</h2>
+
+</div>
+
+<!-- FINAL -->
+<div id="final">
+<h2>¿Te quedas conmigo para siempre? 💗</h2>
+<button onclick="yesLove()">Sí ❤️</button>
+<button id="noBtn" onmouseover="moveNo()">No 💔</button>
+</div>
+
+<!-- ENDING -->
+<div id="ending">
+<h1>Eres el amor de mi vida ❤️</h1>
+</div>
+
+<script>
+function checkPassword(){
+if(document.getElementById("password").value==="05110815"){
+document.getElementById("login").style.display="none";
+document.getElementById("carta").style.display="block";
+
+let music=document.getElementById("music");
+music.volume=0.5;
+music.play().catch(()=>{});
+}
+}
+
+function clickHeart(e){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="💗";
+heart.style.left=e.clientX+"px";
+heart.style.top=e.clientY+"px";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),1000);
+}
+
+window.addEventListener("scroll",()=>{
+if(window.innerHeight+window.scrollY>=document.body.offsetHeight-50){
+document.getElementById("final").style.display="block";
+}
+});
+
+function moveNo(){
+let btn=document.getElementById("noBtn");
+btn.style.transform=`translate(${Math.random()*200-100}px,${Math.random()*200-100}px)`;
+}
+
+function yesLove(){
+
+for(let i=0;i<120;i++){
+setTimeout(()=>{
+let heart=document.createElement("div");
+heart.innerHTML="💗";
+heart.style.position="fixed";
+heart.style.left="50%";
+heart.style.top="50%";
+heart.style.fontSize=(Math.random()*40+20)+"px";
+heart.style.transform="translate(-50%,-50%)";
+heart.style.animation="pop 1.5s forwards";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),1500);
+},i*15);
+}
+
+let music=document.getElementById("music");
+music.volume=1;
+
+setTimeout(()=>{
+document.getElementById("ending").style.opacity="1";
+document.getElementById("ending").style.visibility="visible";
+},1200);
+}
+</script>
+
+</body>
+</html>
